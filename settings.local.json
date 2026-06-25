@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sL --max-time 25 \"https://www.smartfibra.com.br/\")",
+      "Bash(curl -sL --max-time 25 -A \"Mozilla/5.0\" \"https://www.smartfibra.com.br/\" -o site.html -w \"HTTP %{http_code} | %{size_download} bytes\\\\n\")",
+      "Bash(cp LogoPretaSemFundo.png _tmp.png)",
+      "Bash(sips --resampleWidth 1100 _tmp.png)",
+      "Bash(sips -p 460 1100 --padColor FFFFFF _tmp.png --out logo_preview.png)",
+      "Bash(sips -g pixelWidth -g pixelHeight logo_preview.png)",
+      "Bash(python3 -c ' *)",
+      "Bash(sips -g pixelWidth -g pixelHeight logo-branca.png)",
+      "Bash(cp logo-branca.png _w.png)",
+      "Bash(sips --resampleWidth 1000 _w.png)",
+      "Bash(sips -p 620 1000 --padColor 12183A _w.png --out logo_branca_preview.png)",
+      "Bash(rm -f _w.png)",
+      "Bash(cp LogoPretaSemFundo.png _s.png)",
+      "Bash(sips -c 7795 7795 --cropOffset 0 0 _s.png --out _sym.png)",
+      "Bash(sips --resampleWidth 600 _sym.png)",
+      "Bash(sips -s format png -p 600 600 --padColor FFFFFF _sym.png --out symbol_preview.png)",
+      "Bash(rm -f _s.png _sym.png)",
+      "Bash(pip3 install *)",
+      "Bash(python3 -c \"import PIL; print\\('PIL ok', PIL.__version__\\)\")",
+      "Bash(cd \"/Users/vivianepaim/Documents/Grupo Voe /smart fibra/LP\" && rm -f site.html assets/logo_preview.png assets/symbol_preview.png assets/logo_branca_preview.png assets/symbol_on_dark.png assets/networked.jpg assets/optical-fiber-background.jpg assets/LogoPretaSemFundo.png assets/branca-smartfibra1.svg assets/rede.png && ls -la assets)",
+      "Bash(cd \"/Users/vivianepaim/Documents/Grupo Voe /smart fibra/LP\" && rm -f assets/logo-branca.png && ls -la assets)",
+      "Bash(curl -sL --max-time 40 -A \"Mozilla/5.0\" \"https://www.smartfibra.com.br/images/LogoPretaSemFundo.png\" -o _logo_full.png -w \"HTTP %{http_code} | %{size_download} bytes\\\\n\")",
+      "Bash(sips -g pixelWidth -g pixelHeight _logo_full.png)",
+      "Bash(cd \"/Users/vivianepaim/Documents/Grupo Voe /smart fibra/LP/assets\" && rm -f _logo_full.png _logo_white_full.png _logo_white_preview.png && ls -la)",
+      "Bash(sips -g pixelWidth -g pixelHeight -g hasAlpha assets/logo-white.png)",
+      "Bash(rm -f assets/*.b64)",
+      "Bash(awk '{print $5}')",
+      "Bash(cd \"/Users/vivianepaim/Documents/Grupo Voe /smart fibra/LP\" && rm -f index.html && echo \"removido\")",
+      "Bash(cd \"/Users/vivianepaim/Documents/Grupo Voe /smart fibra/LP\" && rm -f _check_*.png _nav_logo_test.png && echo \"limpo\" && ls -la)",
+      "Bash(cd \"/Users/vivianepaim/Documents/Grupo Voe /smart fibra/LP\" && rm -f _map.svg _map.svg.png _map_check.png && echo \"limpo\")"
+    ]
+  }
+}
